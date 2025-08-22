@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+        /* Background image with blur */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url("farmer.png") no-repeat center center/cover;
+            filter: blur(8px);
+            z-index: -1;
+        }
+
+        /* Glassmorphism login box */
+        .glass-box {
+            background: rgba(76, 193, 84, 0.15);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 1.2rem;
+            /* reduced from 2rem */
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .glass-box p {
+            margin: 0.5rem 0;
+            /* reduced spacing */
+            font-size: 1rem;
+            /* smaller text size */
+        }
+
+        .glass-box form {
+            text-align: start;
+        }
+
+        .glass-box .form-label {
+            margin-bottom: 0.25rem;
+            /* tighter labels */
+            font-size: 0.9rem;
+        }
+
+        .glass-box .form-control {
+            padding: 0.4rem 0.6rem;
+            /* smaller inputs */
+            font-size: 0.9rem;
+        }
+
+        .glass-box .btn {
+            padding: 0.4rem;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="glass-box">
+        <h2>Welcome to Harvestly</h2>
+        <p>Freshness delivered, straight from the fields</p>
+        <h5>Create an Account for user and farmer</h5>
+        <form action="">
+            <div class="mb-3">
+                <label for="exampleFormControlInput1" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+            </div>
+            <div class="mb-3">
+                <label for="exampleFormControlInput2" class="form-label">Password</label>
+                <input type="password" class="form-control" id="exampleFormControlInput2" placeholder="Password">
+            </div>
+            <div class="mb-3">
+                <label for="exampleFormControlInput3" class="form-label">Confirm Password</label>
+                <input type="password" class="form-control" id="exampleFormControlInput3"
+                    placeholder="Confirm Password">
+            </div>
+
+            <div class="mb-3">
+                <label for="exampleFormControlInput4" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="exampleFormControlInput4" placeholder="+1234567890">
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Type of User</label>
+                <div>
+                    <input type="radio" class="btn-check" name="userType" id="farmerRadio" value="farmer" autocomplete="off">
+                    <label class="btn btn-outline-success" for="farmerRadio" style="margin-right:8px;">Farmer</label>
+                    <input type="radio" class="btn-check" name="userType" id="consumerRadio" value="consumer" autocomplete="off">
+                    <label class="btn btn-outline-primary" for="consumerRadio">Consumer</label>
+                </div>
+            </div>
+
+            <p>If you have an account, <a href="./login.html">Login</a> </p>
+            <a href="./login.html" class="btn btn-light w-100">Register</a>
+        </form>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        crossorigin="anonymous"></script>
+        
+</body>
+
+</html>
